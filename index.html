@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Linh Kiện Điện Tử Hiền Hiệp</title>
+<meta name="claude:search" content="Trang giới thiệu sản phẩm cho shop linh kiện điện tử Hiền Hiệp trên Shopee. Có thanh tìm kiếm, các tab danh mục như rơ le, đèn LED, điều khiển, IC và thẻ sản phẩm với nút sang Shopee và TikTok. Giao diện giống một danh mục linh kiện điện tử.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Baloo+2:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--font-body:"Be Vietnam Pro";--font-head:"Baloo 2";--bg:#fdf1f4;--surface:#fff;--ink:#3a1f29;--muted:#80606c;--line:#f0d3dc;--board:#a8305f;--board-ink:#fff0f5;--copper:#d6336c;--copper-ink:#fff;--tile:#fbe3ea;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1015;--surface:#2a171f;--ink:#f7e6ec;--muted:#c3a1ae;--line:#43252f;--board:#5c1a38;--tile:#36202a}}
+:root[data-theme="dark"]{--bg:#1c1015;--surface:#2a171f;--ink:#f7e6ec;--muted:#c3a1ae;--line:#43252f;--board:#5c1a38;--tile:#36202a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--font-body),system-ui,sans-serif}
+.head{background:var(--board);color:var(--board-ink);padding:28px 20px 24px;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}
+.wrap{max-width:1100px;margin:0 auto}
+h1{font:700 clamp(30px,6vw,46px)/1.15 var(--font-head),sans-serif;margin:0 0 4px;letter-spacing:.01em}
+.sub{margin:0 0 18px;color:#f9cfdd;font-size:15px}
+.search{display:flex;background:var(--surface);border-radius:8px;overflow:hidden;max-width:560px}
+.search input{flex:1;border:0;padding:13px 14px;font:inherit;background:transparent;color:var(--ink);min-width:0}
+.search input:focus{outline:2px solid var(--copper);outline-offset:-2px}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 20px}
+.tab{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 16px;border-radius:999px;font:500 15px var(--font-body),sans-serif;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--board);border-color:var(--board);color:var(--board-ink)}
+.tab:focus-visible,.btn:focus-visible{outline:2px solid var(--copper);outline-offset:2px}
+main{padding:20px}
+.count{margin:0 0 14px;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.pic{aspect-ratio:4/3;background:var(--tile);position:relative;display:grid;place-items:center;color:var(--muted);font-size:13px}
+.pic img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.badge{position:absolute;top:8px;left:8px;background:var(--copper);color:var(--copper-ink);font-size:12px;font-weight:600;padding:2px 8px;border-radius:4px;z-index:1}
+.body{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cat{font-size:13px;color:var(--muted)}
+h2{font-size:16px;line-height:1.35;margin:0;font-weight:600}
+.desc{font-size:14px;color:var(--muted);margin:0}
+.foot{margin-top:auto;padding-top:10px}
+.price{font:700 26px var(--font-head),sans-serif;color:var(--copper);margin-bottom:8px}
+.btns{display:flex;gap:8px}
+.btn{flex:1;text-align:center;text-decoration:none;padding:9px 6px;border-radius:6px;font-weight:600;font-size:14px}
+.shopee{background:var(--copper);color:var(--copper-ink)}
+.tiktok{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.empty{padding:40px 0;text-align:center;color:var(--muted)}
+footer{background:var(--board);color:#fbe3ec;padding:28px 20px 24px;margin-top:20px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+footer h3{font:700 22px var(--font-head),sans-serif;margin:0 0 8px}
+footer p{margin:4px 0}
+footer a{color:#fff}
+.fgrid iframe{width:100%;height:220px;border:0;border-radius:8px;background:var(--tile)}
+footer .note{margin-top:18px;opacity:.75;font-size:13px;text-align:center}
+@media(max-width:640px){.fgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="head"><div class="wrap">
+<h1>Linh kiện điện tử Hiền Hiệp</h1>
+<p class="sub">Rơ le, đèn LED, module điều khiển, IC. Bấm vào sản phẩm để mua trên Shopee.</p>
+<div class="search"><input id="q" type="search" placeholder="Tìm linh kiện, ví dụ: rơ le 12V" aria-label="Tìm sản phẩm"></div>
+</div></header>
+<nav class="tabs"><div class="wrap" id="tabs" role="tablist"></div></nav>
+<main><div class="wrap">
+<p class="count" id="count"></p>
+<div class="grid" id="grid"></div>
+</div></main>
+<footer><div class="wrap fgrid"><div><h3 id="f-name"></h3><p>Địa chỉ: <span id="f-addr"></span></p><p>Điện thoại: <a id="f-tel"></a></p><p>Giờ mở cửa: <span id="f-hours"></span></p><p><a id="f-dir" target="_blank" rel="noopener">Chỉ đường bằng Google Maps</a></p></div><iframe id="f-map" title="Bản đồ cửa hàng" loading="lazy"></iframe></div><p class="note">Trang này có chứa liên kết tiếp thị. Giá có thể thay đổi trên Shopee.</p></footer>
+<script>
+// Dữ liệu sản phẩm nằm trong products.json
+var P=[];
+// Thông tin cửa hàng: chỉ cần sửa ở đây
+var S={name:"Linh kiện điện tử Hiền Hiệp",phone:"0979 728 996",address:"Hè ngõ Trần Cao Vân, phường Hai Bà Trưng, Hà Nội",hours:"8:00 - 16:00, nghỉ Chủ nhật",map:"Ngõ Trần Cao Vân, Hai Bà Trưng, Hà Nội",link:"https://maps.app.goo.gl/haY78zpSRTyF9t5MA"};
+function fillFooter(){
+ $("f-name").textContent=S.name;$("f-addr").textContent=S.address;$("f-hours").textContent=S.hours;
+ var a=$("f-tel");a.textContent=S.phone;a.href="tel:"+S.phone.replace(/\s/g,"");
+ $("f-map").src="https://www.google.com/maps?q="+encodeURIComponent(S.map)+"&output=embed";
+ $("f-dir").href=S.link;
+}
+var cats=[],tab="Nổi bật",tabs=[];
+// Dán link CSV của Google Sheet (Tệp > Chia sẻ > Xuất bản lên web > CSV) vào giữa hai dấu ngoặc kép. Để trống thì dùng products.json
+var SHEET_URL="";
+function parseCsv(t){var r=[],row=[],f="",q=false,i,c;for(i=0;i<t.length;i++){c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){row.push(f);f=""}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;row.push(f);r.push(row);row=[];f=""}else f+=c}if(f!==""||row.length){row.push(f);r.push(row)}return r}
+function fromCsv(t){return parseCsv(t).slice(1).filter(function(r){return r[0]&&r[0].trim()}).map(function(r){var g=function(k){return(r[k]||"").trim()};return{n:g(0),c:g(1)||"Khác",p:Number(g(2).replace(/\D/g,""))||0,f:/^(x|1|có|co|true|yes|v|✓)$/i.test(g(3)),s:g(4),t:g(5),i:g(6),d:g(7)}})}
+function load(){var u=SHEET_URL?SHEET_URL+(SHEET_URL.indexOf("?")>-1?"&":"?")+"t="+Date.now():"products.json?"+Date.now();fetch(u).then(function(r){return SHEET_URL?r.text().then(fromCsv):r.json()}).then(function(d){P=d;cats=[];P.forEach(function(p){if(cats.indexOf(p.c)<0)cats.push(p.c)});tabs=["Nổi bật","Tất cả"].concat(cats);render()}).catch(function(){$("grid").innerHTML='<div class="empty">Chưa tải được danh sách sản phẩm.</div>'})}
+var $=function(i){return document.getElementById(i)};
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d")}
+function esc(s){return s.replace(/[&<>"]/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]})}
+function card(p){
+ var img=p.i?'<img src="'+esc(p.i)+'" alt="" loading="lazy">':"Chưa có ảnh";
+ return '<article class="card"><div class="pic">'+(p.f?'<span class="badge">Nổi bật</span>':"")+img+'</div><div class="body"><span class="cat">'+esc(p.c)+'</span><h2>'+esc(p.n)+'</h2><p class="desc">'+esc(p.d)+'</p><div class="foot"><div class="price">'+p.p.toLocaleString("vi-VN")+'đ</div><div class="btns"><a class="btn shopee" href="'+esc(p.s||"#")+'" target="_blank" rel="noopener sponsored">Mua trên Shopee</a>'+(p.t?'<a class="btn tiktok" href="'+esc(p.t)+'" target="_blank" rel="noopener sponsored">TikTok</a>':"")+'</div></div></div></article>';
+}
+function render(){
+ var q=norm($("q").value.trim()),list;
+ if(q){list=P.filter(function(p){return norm(p.n+" "+p.c+" "+p.d).indexOf(q)>-1});$("count").textContent=list.length+" kết quả cho \u201C"+$("q").value.trim()+"\u201D"}
+ else{
+  list=tab==="Nổi bật"?P.filter(function(p){return p.f}).slice(0,12):tab==="Tất cả"?P:P.filter(function(p){return p.c===tab});
+  $("count").textContent=list.length+" sản phẩm"+(tab==="Nổi bật"?" nổi bật":"");
+ }
+ $("grid").innerHTML=list.length?list.map(card).join(""):'<div class="empty">Không tìm thấy sản phẩm phù hợp. Thử từ khóa khác nhé.</div>';
+ $("tabs").innerHTML=tabs.map(function(t){return '<button class="tab" role="tab" aria-selected="'+(!q&&t===tab)+'" data-t="'+t+'">'+t+'</button>'}).join("");
+}
+$("tabs").addEventListener("click",function(e){var t=e.target.dataset.t;if(t){tab=t;$("q").value="";render()}});
+$("q").addEventListener("input",render);
+fillFooter();
+load();
+</script>
+</body>
+</html>
