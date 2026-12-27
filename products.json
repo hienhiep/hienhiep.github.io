@@ -1,0 +1,162 @@
+[
+ {
+  "n": "Module rơ le 5V 1 kênh có opto",
+  "c": "Rơ le",
+  "d": "Kích mức thấp, có cách ly quang, tải 10A.",
+  "p": 12000,
+  "f": true,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "Module rơ le 4 kênh 12V",
+  "c": "Rơ le",
+  "d": "4 rơ le độc lập, dùng cho tủ điện thông minh.",
+  "p": 48000,
+  "f": true,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "Rơ le Omron MY2N 24VDC",
+  "c": "Rơ le",
+  "d": "Rơ le trung gian 8 chân, tiếp điểm 5A.",
+  "p": 65000,
+  "f": false,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "Rơ le thời gian 12V có hẹn giờ",
+  "c": "Rơ le",
+  "d": "Điều chỉnh thời gian trễ từ 0 đến 10 phút.",
+  "p": 38000,
+  "f": false,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "LED 5mm đỏ (túi 100 con)",
+  "c": "Đèn LED",
+  "d": "LED báo tín hiệu, điện áp 2V, độ sáng cao.",
+  "p": 15000,
+  "f": true,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "Dải LED 12V 5050 cuộn 5m",
+  "c": "Đèn LED",
+  "d": "300 bóng, có keo dán sẵn, chống nước IP65.",
+  "p": 95000,
+  "f": true,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "LED siêu sáng 10W trắng",
+  "c": "Đèn LED",
+  "d": "Chip công suất lớn, cần tản nhiệt đi kèm.",
+  "p": 22000,
+  "f": true,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "Màn hình LED 7 đoạn 4 số",
+  "c": "Đèn LED",
+  "d": "Hiển thị số, anode chung, loại 0.56 inch.",
+  "p": 18000,
+  "f": false,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "Arduino Uno R3 kèm cáp",
+  "c": "Điều khiển",
+  "d": "Bo mạch học lập trình, chip ATmega328P.",
+  "p": 135000,
+  "f": true,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "ESP32 DevKit có WiFi và Bluetooth",
+  "c": "Điều khiển",
+  "d": "Lõi kép, dùng cho dự án IoT.",
+  "p": 98000,
+  "f": true,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "Bộ điều khiển từ xa RF 433MHz 4 nút",
+  "c": "Điều khiển",
+  "d": "Kèm mạch thu, điều khiển xa đến 50m.",
+  "p": 42000,
+  "f": true,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "Module điều khiển động cơ L298N",
+  "c": "Điều khiển",
+  "d": "Điều khiển 2 động cơ DC hoặc 1 động cơ bước.",
+  "p": 35000,
+  "f": false,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "IC NE555 (10 con)",
+  "c": "IC",
+  "d": "IC tạo xung và định thời, vỏ DIP-8.",
+  "p": 20000,
+  "f": true,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "IC LM358 khuếch đại thuật toán",
+  "c": "IC",
+  "d": "2 kênh khuếch đại, nguồn đơn.",
+  "p": 9000,
+  "f": false,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "Module hạ áp LM2596 3A",
+  "c": "IC",
+  "d": "Hạ áp DC, điều chỉnh bằng biến trở.",
+  "p": 28000,
+  "f": true,
+  "s": "",
+  "t": "",
+  "i": ""
+ },
+ {
+  "n": "IC ATmega328P-PU",
+  "c": "IC",
+  "d": "Vi điều khiển 8-bit, đã nạp bootloader.",
+  "p": 75000,
+  "f": false,
+  "s": "",
+  "t": "",
+  "i": ""
+ }
+]
