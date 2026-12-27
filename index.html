@@ -80,7 +80,7 @@ function fillFooter(){
 }
 var cats=[],tab="Nổi bật",tabs=[];
 // Dán link CSV của Google Sheet (Tệp > Chia sẻ > Xuất bản lên web > CSV) vào giữa hai dấu ngoặc kép. Để trống thì dùng products.json
-var SHEET_URL="";
+var SHEET_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vRWKCZsS5tP84VhIbervNAbr7XI9Tz2Ucd8OuMDrasbrZdkVeZNVlli31yFi4G79NF5T4hfI11k96VS/pub?gid=0&single=true&output=csv";
 function parseCsv(t){var r=[],row=[],f="",q=false,i,c;for(i=0;i<t.length;i++){c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){row.push(f);f=""}else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;row.push(f);r.push(row);row=[];f=""}else f+=c}if(f!==""||row.length){row.push(f);r.push(row)}return r}
 function fromCsv(t){return parseCsv(t).slice(1).filter(function(r){return r[0]&&r[0].trim()}).map(function(r){var g=function(k){return(r[k]||"").trim()};return{n:g(0),c:g(1)||"Khác",p:Number(g(2).replace(/\D/g,""))||0,f:/^(x|1|có|co|true|yes|v|✓)$/i.test(g(3)),s:g(4),t:g(5),i:g(6),d:g(7)}})}
 function load(){var u=SHEET_URL?SHEET_URL+(SHEET_URL.indexOf("?")>-1?"&":"?")+"t="+Date.now():"products.json?"+Date.now();fetch(u).then(function(r){return SHEET_URL?r.text().then(fromCsv):r.json()}).then(function(d){P=d;cats=[];P.forEach(function(p){if(cats.indexOf(p.c)<0)cats.push(p.c)});tabs=["Nổi bật","Tất cả"].concat(cats);render()}).catch(function(){$("grid").innerHTML='<div class="empty">Chưa tải được danh sách sản phẩm.</div>'})}
