@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<link rel="preload" as="image" href="/img/hero1.jpg">
+<link rel="preload" as="image" href="/img/hero2.jpg">
+<link rel="preload" as="image" href="/img/hero3.jpg">
+<link rel="preload" as="image" href="/img/hero4.jpg">
+<link rel="preload" as="image" href="/img/hero5.jpg">
+
+<title>Academic Profile</title>
+
+<link rel="icon" type="image/jpeg" href="/img/favicon.jpg">
+
+<meta property="og:title" content="Academic Profile">
+<meta property="og:description" content="Portfolio & Projects">
+<meta property="og:image" content="https://nguyen-phan-anh.github.io/img/preview.jpg">
+<meta property="og:url" content="https://nguyen-phan-anh.github.io/">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+  <!-- Sidebar -->
+  <div id="sidebar"></div>
+
+  <main class="main">
+
+    <section class="hero" id="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1>Hi, I'm Phan Anh</h1>
+        <p>Information Systems • Data Analytics • English</p>
+        <a href="/CV.pdf" class="btn" download>Download CV</a>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+<script>
+const heroImages = [
+  "/img/hero1.jpg",
+  "/img/hero2.jpg",
+  "/img/hero3.jpg",
+  "/img/hero4.jpg",
+  "/img/hero5.jpg"
+];
+
+let current = 0;
+const hero = document.getElementById("hero");
+
+function changeHero() {
+  hero.style.backgroundImage = `url('${heroImages[current]}')`;
+  hero.style.backgroundSize = "cover";
+  hero.style.backgroundPosition = "center";
+  hero.style.transition = "background-image 1s ease-in-out";
+
+  current = (current + 1) % heroImages.length;
+}
+
+changeHero();
+setInterval(changeHero, 5000);
+</script>
+
+<script src="/js/main.js"></script>
+
+</body>
+</html>
