@@ -56,7 +56,7 @@ footer .note{margin-top:18px;opacity:.75;font-size:13px;text-align:center}
 
 .deal{margin:12px 0 0;background:rgba(255,255,255,.16);display:inline-block;padding:6px 12px;border-radius:999px;font-size:14px}
 .btn.add{display:block;width:100%;border:0;margin-bottom:8px;background:var(--board);color:var(--board-ink);font:600 14px var(--font-body),sans-serif;cursor:pointer;padding:9px 6px;border-radius:6px}
-.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;background:var(--copper);color:var(--copper-ink);border:0;border-radius:999px;padding:12px 18px;font:600 15px var(--font-body),sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}
+.fab{position:fixed;right:16px;bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:20;background:var(--copper);color:var(--copper-ink);border:0;border-radius:999px;padding:12px 18px;font:600 15px var(--font-body),sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer}
 .mask{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;display:none;align-items:flex-end;justify-content:center}
 .mask.on{display:flex}
 .sheet{background:var(--surface);width:100%;max-width:520px;max-height:92vh;overflow:auto;border-radius:14px 14px 0 0;padding:16px;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
@@ -77,33 +77,60 @@ footer .note{margin-top:18px;opacity:.75;font-size:13px;text-align:center}
 .order table{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
 .order td{padding:6px 0;border-top:1px solid var(--line)}
 .order td:last-child{text-align:right;white-space:nowrap;font-weight:600}
+.head .wrap{position:relative}
+.hgrid{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:start}
+.hr{padding-top:50px}
+.cartbtn{position:absolute;top:-8px;right:0;width:46px;height:46px;border-radius:50%;border:0;background:var(--surface);color:var(--copper);display:grid;place-items:center;cursor:pointer}
+.cnt{position:absolute;top:-5px;right:-5px;min-width:22px;height:22px;border-radius:11px;background:var(--copper);color:var(--copper-ink);font:600 12px/18px var(--font-body),sans-serif;border:2px solid var(--board);padding:0 4px;text-align:center}
+.cnt[hidden],.top[hidden]{display:none}
+.contact{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.14);border-radius:12px;padding:10px 14px}
+.contact img{display:block;width:92px;height:92px;border-radius:8px;background:#fff;padding:4px}
+.contact b{display:block;font-size:13px;font-weight:500;color:#f9cfdd}
+.contact a.tel{color:#fff;font:700 24px/1.2 var(--font-head),sans-serif;text-decoration:none;display:block}
+.contact small{display:block;font-size:12px;color:#f9cfdd;margin-top:2px}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.hr{padding-top:0}.head h1{padding-right:56px}}
+.top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;width:46px;height:46px;border-radius:50%;border:0;background:var(--board);color:var(--board-ink);font-size:22px;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.pol{font-size:13px;color:var(--muted);margin:10px 0 0}
+.pol-f{margin:16px 0 0;padding:10px;border-radius:8px;background:rgba(255,255,255,.12);text-align:center;font-weight:500}
 </style>
 </head>
 <body>
-<header class="head"><div class="wrap">
+<header class="head"><div class="wrap hgrid">
+<div class="hl">
 <h1>Linh kiện điện tử Hiền Hiệp</h1>
-<p class="sub">Rơ le, đèn LED, module điều khiển, IC. Bấm vào sản phẩm để mua trên Shopee.</p>
+<p class="sub">Rơ le, đèn LED, module điều khiển, IC. Mua trên Shopee hoặc đặt qua Zalo.</p>
 <div class="search"><input id="q" type="search" placeholder="Tìm linh kiện, ví dụ: rơ le 12V" aria-label="Tìm sản phẩm"></div>
 <p class="deal">Đặt qua Zalo thường rẻ hơn trên sàn. Thêm hàng vào giỏ, chốt đơn rồi gửi cho shop.</p>
+</div>
+<div class="hr">
+<button class="cartbtn" id="cartbtn" aria-label="Giỏ hàng"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><span class="cnt" id="cnt" hidden>0</span></button>
+<div class="contact"><a id="h-qr" target="_blank" rel="noopener"><img src="zalo-qr.png" alt="Mã QR Zalo của shop" width="92" height="92"></a><div><b>Gọi hoặc nhắn Zalo</b><a class="tel" id="h-tel"></a><small>Quét mã QR để nhắn Zalo</small></div></div>
+</div>
 </div></header>
 <nav class="tabs"><div class="wrap" id="tabs" role="tablist"></div></nav>
 <main><div class="wrap">
 <p class="count" id="count"></p>
 <div class="grid" id="grid"></div>
 </div></main>
-<footer><div class="wrap fgrid"><div><h3 id="f-name"></h3><p>Địa chỉ: <span id="f-addr"></span></p><p>Điện thoại: <a id="f-tel"></a></p><p>Giờ mở cửa: <span id="f-hours"></span></p><p><a id="f-dir" target="_blank" rel="noopener">Chỉ đường bằng Google Maps</a></p></div><iframe id="f-map" title="Bản đồ cửa hàng" loading="lazy"></iframe></div><p class="note">Trang này có chứa liên kết tiếp thị. Giá có thể thay đổi trên Shopee.</p></footer>
+<footer><div class="wrap fgrid"><div><h3 id="f-name"></h3><p>Địa chỉ: <span id="f-addr"></span></p><p>Điện thoại: <a id="f-tel"></a></p><p>Giờ mở cửa: <span id="f-hours"></span></p><p><a id="f-dir" target="_blank" rel="noopener">Chỉ đường bằng Google Maps</a></p></div><iframe id="f-map" title="Bản đồ cửa hàng" loading="lazy"></iframe></div><p class="pol-f" id="f-policy"></p><p class="note">Trang này có chứa liên kết tiếp thị. Giá có thể thay đổi trên Shopee.</p></footer>
 <button class="fab" id="fab">Giỏ hàng (0)</button>
+<button class="top" id="top" aria-label="Lên đầu trang" hidden>↑</button>
 <div class="mask" id="mask"><div class="sheet" id="sheet"></div></div>
 <script>
 // Dữ liệu sản phẩm nằm trong products.json
 var P=[];
 // Thông tin cửa hàng: chỉ cần sửa ở đây
 var S={name:"Linh kiện điện tử Hiền Hiệp",phone:"0979 728 996",address:"Hè ngõ Trần Cao Vân, phường Hai Bà Trưng, Hà Nội",hours:"8:00 - 16:00, nghỉ Chủ nhật",map:"Ngõ Trần Cao Vân, Hai Bà Trưng, Hà Nội",link:"https://maps.app.goo.gl/haY78zpSRTyF9t5MA"};
+// Chính sách cửa hàng: sửa ở đây, tự hiện ở chân trang, giỏ hàng và đơn hàng
+var POLICY="Sản phẩm đều là sản phẩm mới tinh. Cửa hàng không bảo hành, hàng đã mua miễn đổi, trả lại.";
 function fillFooter(){
  $("f-name").textContent=S.name;$("f-addr").textContent=S.address;$("f-hours").textContent=S.hours;
  var a=$("f-tel");a.textContent=S.phone;a.href="tel:"+S.phone.replace(/\s/g,"");
  $("f-map").src="https://www.google.com/maps?q="+encodeURIComponent(S.map)+"&output=embed";
  $("f-dir").href=S.link;
+ $("f-policy").textContent=POLICY;
+ var h=$("h-tel");h.textContent=S.phone;h.href="tel:"+S.phone.replace(/\s/g,"");
+ $("h-qr").href="https://zalo.me/"+S.phone.replace(/\D/g,"");
 }
 var cats=[],tab="Nổi bật",tabs=[];
 // Dán link CSV của Google Sheet (Tệp > Chia sẻ > Xuất bản lên web > CSV) vào giữa hai dấu ngoặc kép. Để trống thì dùng products.json
@@ -135,13 +162,14 @@ fillFooter();
 var cart={},info={n:"",p:"",a:""},ord={};
 try{cart=JSON.parse(localStorage.getItem("cart")||"{}")}catch(e){}
 function saveCart(){try{localStorage.setItem("cart",JSON.stringify(cart))}catch(e){}updFab()}
-function updFab(){var n=0;for(var k in cart)n+=cart[k];$("fab").textContent="Giỏ hàng ("+n+")"}
+function updFab(){var n=0;for(var k in cart)n+=cart[k];$("fab").textContent="Giỏ hàng ("+n+")";var c=$("cnt");c.textContent=n;c.hidden=!n}
 function readInfo(){if($("cn"))info={n:$("cn").value.trim(),p:$("cp").value.trim(),a:$("ca").value.trim()}}
 function cartView(){
  var ks=Object.keys(cart),h='<h3>Giỏ hàng</h3><div class="tip">Đặt qua Zalo thường rẻ hơn trên sàn. Chọn xong bấm Chốt đơn, chụp màn hình đơn rồi gửi cho shop qua Zalo.</div>';
  if(!ks.length)h+='<p>Giỏ hàng đang trống.</p>';
  else{
   ks.forEach(function(k){h+='<div class="line"><div class="nm">'+esc(k)+'</div><div class="qty"><button data-q="-" data-k="'+esc(k)+'" aria-label="Giảm">−</button><b>'+cart[k]+'</b><button data-q="+" data-k="'+esc(k)+'" aria-label="Tăng">+</button></div></div>'});
+  h+='<p class="pol">'+esc(POLICY)+'</p>';
   h+='<input id="cn" placeholder="Tên của bạn (không bắt buộc)" value="'+esc(info.n)+'"><input id="cp" inputmode="tel" placeholder="Số điện thoại" value="'+esc(info.p)+'"><input id="ca" placeholder="Địa chỉ nhận hàng" value="'+esc(info.a)+'"><button class="go" data-a="order">Chốt đơn</button>';
  }
  $("sheet").innerHTML=h+'<button class="go alt" data-a="close">Đóng</button>';
@@ -153,10 +181,11 @@ function orderText(){
  return t;
 }
 function orderView(){
- ord={code:"HH"+(1000+Math.floor(Math.random()*9000)),t:new Date().toLocaleString("vi-VN")};
+ var d=new Date(),z=function(n){return("0"+n).slice(-2)};
+ ord={code:"HH-"+z(d.getDate())+z(d.getMonth()+1)+z(d.getFullYear()%100)+"-"+z(d.getHours())+z(d.getMinutes()),t:d.toLocaleString("vi-VN")};
  var ks=Object.keys(cart),rows=ks.map(function(k,i){return '<tr><td>'+(i+1)+'. '+esc(k)+'</td><td>x '+cart[k]+'</td></tr>'}).join("");
  var cu=(info.n?'<p><b>Khách:</b> '+esc(info.n)+'</p>':'')+(info.p?'<p><b>SĐT:</b> '+esc(info.p)+'</p>':'')+(info.a?'<p><b>Địa chỉ:</b> '+esc(info.a)+'</p>':'');
- $("sheet").innerHTML='<h3>Đơn hàng của bạn</h3><div class="tip">Hãy <b>chụp màn hình</b> đơn bên dưới rồi gửi cho shop qua Zalo.</div><div class="order"><h4>ĐƠN HÀNG</h4><div class="meta">'+esc(S.name)+' · Mã '+ord.code+' · '+ord.t+'</div>'+cu+'<table>'+rows+'</table><p style="margin-top:10px;color:var(--muted)">Shop sẽ báo giá và phí giao hàng qua Zalo.</p></div><a class="go" href="https://zalo.me/'+S.phone.replace(/\D/g,"")+'" target="_blank" rel="noopener">Mở Zalo của shop ('+esc(S.phone)+')</a><button class="go alt" data-a="copy">Sao chép đơn dạng chữ</button><button class="go alt" data-a="back">Sửa đơn</button>';
+ $("sheet").innerHTML='<h3>Đơn hàng của bạn</h3><div class="tip">Hãy <b>chụp màn hình</b> đơn bên dưới rồi gửi cho shop qua Zalo.</div><div class="order"><h4>ĐƠN HÀNG</h4><div class="meta">'+esc(S.name)+' · Mã '+ord.code+' · '+ord.t+'</div>'+cu+'<table>'+rows+'</table><p style="margin-top:10px;color:var(--muted)">Shop sẽ báo giá và phí giao hàng qua Zalo.</p><p class="pol">'+esc(POLICY)+'</p></div><a class="go" href="https://zalo.me/'+S.phone.replace(/\D/g,"")+'" target="_blank" rel="noopener">Mở Zalo của shop ('+esc(S.phone)+')</a><button class="go alt" data-a="copy">Sao chép đơn dạng chữ</button><button class="go alt" data-a="back">Sửa đơn</button>';
 }
 function copyText(t){return(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).catch(function(){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(e){}a.remove()})}
 $("grid").addEventListener("click",function(e){
@@ -164,7 +193,9 @@ $("grid").addEventListener("click",function(e){
  cart[n]=(cart[n]||0)+1;saveCart();e.target.textContent="Đã thêm ✓";
  setTimeout(function(){e.target.textContent="+ Thêm vào giỏ"},900);
 });
-$("fab").onclick=function(){cartView();$("mask").classList.add("on")};
+function openCart(){cartView();$("mask").classList.add("on")}
+$("fab").onclick=openCart;$("cartbtn").onclick=openCart;
+var tb=$("top");window.addEventListener("scroll",function(){tb.hidden=window.scrollY<400},{passive:true});tb.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};
 $("mask").addEventListener("click",function(e){if(e.target===this)this.classList.remove("on")});
 $("sheet").addEventListener("click",function(e){
  var b=e.target,a=b.getAttribute("data-a"),q=b.getAttribute("data-q"),k=b.getAttribute("data-k");
